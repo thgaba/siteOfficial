@@ -1,0 +1,1 @@
+addEventListener('storage',e=>{if(e.key==='dh-notices'){notices=localRead('dh-notices',[]);announce()}if(e.key==='dh-seen'){seen=localRead('dh-seen',[]);announce()}});

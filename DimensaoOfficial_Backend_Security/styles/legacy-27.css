@@ -1,0 +1,1 @@
+html[data-dh-theme] .dh-footer .dh-footer-grid section:nth-child(2){display:grid!important;grid-template-columns:repeat(2,46px);justify-content:start;align-content:start;gap:10px}html[data-dh-theme] .dh-footer .dh-footer-grid section:nth-child(2) h2{grid-column:1/-1}

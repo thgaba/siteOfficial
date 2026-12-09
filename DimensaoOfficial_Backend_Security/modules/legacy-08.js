@@ -1,0 +1,1 @@
+(()=>{const previous=role;role=function(){previous();document.querySelectorAll('.adminEntry12').forEach(b=>b.hidden=admin);};document.querySelectorAll('.adminEntry12').forEach(b=>b.onclick=()=>{$('#role').click()});frame.onload=()=>role();role();document.querySelector('#showgroups').onclick=()=>rooms(false);})();
