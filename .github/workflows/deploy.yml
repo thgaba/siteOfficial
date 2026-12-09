@@ -1,0 +1,70 @@
+
+name: Publicar DimensaoOfficial
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+env:
+  ZIP_FILE: DimensaoOfficial_Backend_Security.zip
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Extrair site
+        run: |
+          mkdir -p extracted public
+          unzip -q "$ZIP_FILE" -d extracted
+
+          ROOT="extracted"
+
+          if [ ! -f "$ROOT/index.html" ]; then
+            ROOT=$(dirname "$(find extracted -name index.html -type f | sort | head -n 1)")
+          fi
+
+          test -f "$ROOT/index.html"
+          test -f "$ROOT/B&G/index.html"
+
+          cp "$ROOT/index.html" public/
+
+          for folder in "B&G" assets styles modules services; do
+            if [ -d "$ROOT/$folder" ]; then
+              cp -r "$ROOT/$folder" public/
+            fi
+          done
+
+          touch public/.nojekyll
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparar publicacao
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publicar DimensaoOfficial
+        id: deployment
+        uses: actions/deploy-pages@v4
