@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: DimensaoOfficial_Backend_Security.zip
+  ZIP_FILE: Site-DimensaoHadouken-Official-Build-0-Visual-Restaurado.zip
 
 jobs:
   build:
