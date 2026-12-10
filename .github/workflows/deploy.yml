@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: Site-DimensaoHadouken-Official-Build-0-31.zip
+  ZIP_FILE: Site-DimensaoHadouken-Official-Build-0-32.zip
         
 
 jobs:
