@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "Site - DH 2.0.zip"
+  ZIP_FILE: "Site - DH 2.1.zip"
         
 
 jobs:
