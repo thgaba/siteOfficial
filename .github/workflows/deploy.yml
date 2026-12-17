@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DimensãoHadoukn - ArtUpdate 1.0.zip"
+  ZIP_FILE: "BryanDrawStudio-1.2.zip"
         
 
 jobs:
