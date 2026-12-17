@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-4.7-Bug-Fix.zip"
+  ZIP_FILE: "DH-4.8-Fanart-Viewer.zip"
         
 
 jobs:
