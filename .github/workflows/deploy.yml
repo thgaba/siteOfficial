@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-4.4-Big-Visual-Fix.zip"
+  ZIP_FILE: "DH-4.6-Visual-Fluidity.zip"
         
 
 jobs:
