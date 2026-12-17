@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "Artes-Update-1.4.zip"
+  ZIP_FILE: "Artes-Update-1.5.zip"
         
 
 jobs:
