@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH 4.1 — Creative Update.zip"
+  ZIP_FILE: "DimensaoHadoukn-ArtUpdate-1.0.zip"
         
 
 jobs:
