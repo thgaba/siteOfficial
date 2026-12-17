@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "artupdate.zip"
+  ZIP_FILE: "DimensãoHadoukn - ArtUpdate 1.0.zip"
         
 
 jobs:
