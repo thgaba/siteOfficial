@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-5.2-Studio-Redesign.zip"
+  ZIP_FILE: "DH-5.3-Visual-V5.zip"
         
 
 jobs:
