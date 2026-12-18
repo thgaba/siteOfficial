@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-5.5-Identity-Fix.zip"
+  ZIP_FILE: "DH-5.6-Fanart-Layout-Fix.zip"
         
 
 jobs:
