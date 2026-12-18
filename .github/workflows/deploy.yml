@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-5.7-Interactions.zip"
+  ZIP_FILE: "DH-6.0-Creative-Tools.zip"
         
 
 jobs:
