@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-5.1-Studio-Toolbar.zip"
+  ZIP_FILE: "DH-5.2-Studio-Redesign.zip"
         
 
 jobs:
