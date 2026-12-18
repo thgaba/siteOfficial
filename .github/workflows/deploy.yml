@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-5.4-Social-Studio.zip"
+  ZIP_FILE: "DH-5.5-Identity-Fix.zip"
         
 
 jobs:
