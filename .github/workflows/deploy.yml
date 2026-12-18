@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-6.2-Chromatic-Wheel.zip"
+  ZIP_FILE: "Site - DimensaoHadouken 0.0.1.zip"
         
 
 jobs:
