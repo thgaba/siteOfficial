@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-4.9-Fanart-Moderation.zip"
+  ZIP_FILE: "DH-5.1-Studio-Toolbar.zip"
         
 
 jobs:
