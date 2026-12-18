@@ -1,4 +1,3 @@
-
 name: Publicar DimensaoOfficial
 
 on:
@@ -15,7 +14,6 @@ concurrency:
 
 env:
   ZIP_FILE: "Site - DimensaoHadouken 0.0.29.zip"
-        
 
 jobs:
   build:
@@ -33,19 +31,24 @@ jobs:
           ROOT="extracted"
 
           if [ ! -f "$ROOT/index.html" ]; then
-            ROOT=$(dirname "$(find extracted -name index.html -type f | sort | head -n 1)")
+            INDEX=$(find extracted -name index.html -type f | sort | head -n 1)
+            if [ -z "$INDEX" ]; then
+              echo "ERRO: index.html nao encontrado"
+              exit 1
+            fi
+            ROOT=$(dirname "$INDEX")
           fi
 
-          test -f "$ROOT/index.html"
-          test -f "$ROOT/B&G/index.html"
+          echo "Pasta do site: $ROOT"
 
-          cp "$ROOT/index.html" public/
+          cp -a "$ROOT/." public/
 
-          for folder in "B&G" assets styles modules services; do
-            if [ -d "$ROOT/$folder" ]; then
-              cp -r "$ROOT/$folder" public/
-            fi
-          done
+          test -f public/index.html
+
+          if [ ! -f "public/B&G/index.html" ]; then
+            mkdir -p "public/B&G"
+            printf '%s\n' '<!DOCTYPE html><html><head><meta charset="UTF-8"><script>location.replace("../"+location.search+location.hash);</script></head><body><a href="../">Acessar site</a></body></html>' > "public/B&G/index.html"
+          fi
 
           touch public/.nojekyll
 
