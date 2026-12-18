@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-6.0-Creative-Tools.zip"
+  ZIP_FILE: "DH-6.2-Chromatic-Wheel.zip"
         
 
 jobs:
