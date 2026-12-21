@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "DH-0.0.51.zip"
+  ZIP_FILE: "DH-0.0.52.zip"
 
 jobs:
   build:
