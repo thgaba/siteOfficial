@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "Site - DimensaoHadouken 0.0.42.zip"
+  ZIP_FILE: "Site - DimensaoHadouken 0.0.45.zip"
 
 jobs:
   build:
