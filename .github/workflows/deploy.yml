@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZIP_FILE: "Mega Official - Dimensão Hadouken site 0.0.0.0.5.zip"
+  ZIP_FILE: "Mega Official - Dimensão Hadouken site 0.0.0.0.6.zip"
 
 jobs:
   build:
